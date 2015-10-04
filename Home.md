@@ -7,4 +7,4 @@ Welcome to the NUSSkylab wiki!
 To be continued
 
 ### Focus group meeting questionnaire
-To be continued
+[Adviser focus group meeting questionnaire](https://github.com/nusskylab/nusskylab/wiki/Focus-group-meeting-questionnaire:-adviser)
