@@ -1,1 +1,1 @@
-Created by Justin Ng.
+Created by NUSSkylab Group
