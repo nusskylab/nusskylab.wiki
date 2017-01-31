@@ -5,6 +5,9 @@ Welcome to the NUSSkylab wiki!
 
 [Setting up Skylab locally](https://github.com/nusskylab/nusskylab/wiki/Local-Installations-(Non-Vagrant))
 
+[Setting up Thredded](https://github.com/nusskylab/nusskylab/wiki/Thredded-Setup-Guide)
+- Thredded is our mounted forum engine.
+
 ### Server setup guide
 [Server setup guide](https://github.com/nusskylab/nusskylab/wiki/Server-Setup-Guide)
 
