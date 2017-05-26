@@ -1,6 +1,6 @@
 The recommended installation procedure in setup using Vagrant has not been updated for newer versions of OS X. While a fix is being worked on, this is an installation guide to help you run the app on your local machine.
 
-_Tested by [Justin](github.com/njyjn) and [Phuc](github.com/le-minhphuc) as at Jan 18, 2017._
+_Tested by [Justin](github.com/njyjn) as at May 26 2017._
 
 # Prerequisites
 - Homebrew
@@ -13,6 +13,8 @@ bundle install                                      # installs all required gems
 initdb path/to/new-folder-name-for-db               # initializes a new db cluster
 postgres -D path/to/new-folder-name-for-db          # initializes the created database
 ```
+You may encounter a Puma installation error during `bundle install` on macOS El Capitan and later. Refer to this: https://github.com/puma/puma/issues/783 for fix.
+
 &nbsp;
 2. Open a new Terminal window. Now we will create a new user nusskylab.
 
