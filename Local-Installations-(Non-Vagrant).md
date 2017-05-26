@@ -13,7 +13,9 @@ bundle install                                      # installs all required gems
 initdb path/to/new-folder-name-for-db               # initializes a new db cluster
 postgres -D path/to/new-folder-name-for-db          # initializes the created database
 ```
-You may encounter a Puma installation error during `bundle install` on macOS El Capitan and later. Refer to this: https://github.com/puma/puma/issues/783 for fix.
+
+- You may encounter a Puma installation error during `bundle install` on macOS El Capitan and later. Refer to this: https://github.com/puma/puma/issues/783 for fix. (Remember to change version)
+- Same for CapybaraWebKit. Refer here: https://github.com/thoughtbot/capybara-webkit/wiki/Installing-Qt-and-compiling-capybara-webkit#macos-sierra-1012-el-capitan-1011-and-yosemite-1010
 
 &nbsp;
 2. Open a new Terminal window. Now we will create a new user nusskylab.
