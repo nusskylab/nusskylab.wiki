@@ -51,6 +51,14 @@ Open a new terminal tab
 cd path/to/nusskylab   
 vagrant rsync-auto     #run the command to sync folders with vagrant
 ```
+&nbsp;
+If rsync is running, you should the log below in your terminal
+```
+==> default: Doing an initial rsync...
+==> default: Rsyncing folder: /Users/wengkiat/webprojects/nusskylab/ => /vagrant
+==> default:   - Exclude: [".vagrant/", ".git/"]
+==> default: Watching: /Users/wengkiat/webprojects/nusskylab
+```
 # Configuring the first ever admin
 **DO THESE STEPS WITHIN VAGRANT (ssh vagrant)**
 1. Log in using NUS OpenID at `0.0.0.0:3000`.
