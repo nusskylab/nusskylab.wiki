@@ -1,0 +1,75 @@
+This is the recommended installation procedure in setup using Vagrant. 
+
+_Tested by [Weng Kiat](github.com/wengkiat) as at June 10 2017._
+
+# Prerequisites
+1. Install [Vagrant](https://www.vagrantup.com/downloads.html) 
+2. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+
+# Preparation
+1. Clone NUSSkylab into your desired directory
+```
+cd path/to/your-desired-directory                                  # Change directory to the directory you want to clone
+git clone https://github.com/nusskylab/nusskylab.git               # Clone NUSSkylab
+```
+&nbsp;
+2. Set up Vagrant.
+Make sure you have installed [Vagrant](https://www.vagrantup.com/downloads.html) and [VirtualBox](https://www.virtualbox.org/wiki/Downloads).
+Upon vagrant up, let it run while it sets up.
+```
+cd path/to/nusskylab  #change directory into the directory of NUSSkylab                                                 
+vagrant up            # creates the default user
+```
+&nbsp:
+If you see the below error log upon completion of vagrant up, it means rails is install and ready to go.
+**THIS IS AN ERROR RESULTING FROM TESTING THE VAGRANT FILE, IT WILL NOT AFFECT DEVELOPMENT.**
+**IF THERE ARE OTHER ERRORS OTHER THAN THIS, PLEASE CREATE A NEW ISSUE AND WE WILL LOOK AT IT.**
+```
+==> default: /home/vagrant/.rbenv/versions/2.3.3/lib/ruby/gems/2.3.0/gems/devise-3.5.10/lib/devise/rails/routes.rb:489:in `raise_no_secret_key': Devise.secret_key was not set. Please add the following to your Devise initializer:
+==> default:
+==> default:   config.secret_key = '912d57f7ce2672164ad1ba1cbfebf9210bcdb8a0bded6a02fb150d20d8a8d1848cf94dec7fbd13ed7544df794df5477956eb86da75a624d80a4320333b5244f2'
+==> default:
+==> default: Please ensure you restarted your application after installing Devise or setting the key.
+```
+&nbsp;
+3. Start development with vagrant.
+```
+cd path/to/nusskylab
+vagrant ssh
+cd /vagrant
+```
+&nbsp;
+4. Run the server on `0.0.0.0`
+```
+rails server -b 0.0.0.0
+```
+On your browser visit `0.0.0.0:3000` to access Skylab.
+&nbsp;
+5. Sync local folders with vagrant folders so you can make changes locally or in vagrant
+```
+Open a new terminal tab
+cd path/to/nusskylab   
+vagrant rsync-auto     #run the command to sync folders with vagrant
+```
+# Configuring the first ever admin
+**DO THESE STEPS WITHIN VAGRANT (ssh vagrant)**
+1. Log in using NUS OpenID at `0.0.0.0:3000`.
+
+2. Check your `id` in `nusskylab_dev` database, `users` table.
+```
+psql -d nusskylab_dev
+SELECT * FROM users;
+```
+&nbsp;
+3. Create new entry in `nusskylab_dev` database, `admins` table. **Replace `user_id` with your user `id` referenced previously.**
+```
+INSERT INTO admins VALUES (1, **user_id** , current_timestamp, current_timestamp, extract(year from current_date));
+```
+
+# Up and running
+```
+postgres -D nusskylab-db         # start the db instance
+rails server -b 0.0.0.0          # start the rails server
+```
+
+On your browser visit `0.0.0.0:3000` to access Skylab.
