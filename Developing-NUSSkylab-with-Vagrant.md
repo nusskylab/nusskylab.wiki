@@ -39,11 +39,24 @@ vagrant ssh
 cd /vagrant
 ```
 &nbsp;
-4. Run the server on `0.0.0.0`
+4. Run the server on `0.0.0.0` <br>
+Make sure you are in the directory in vagrant after ssh into vagrant.
 ```
 rails server -b 0.0.0.0
 ```
-On your browser visit `0.0.0.0:3000` to access Skylab. <br> <br><br>
+&nbsp;
+You should see the log below if rails is running successfully running
+```
+=> Booting Puma
+=> Rails 4.2.2 application starting in development on http://0.0.0.0:3000
+=> Run `rails server -h` for more startup options
+=> Ctrl-C to shutdown server
+Puma 2.11.3 starting...
+* Min threads: 0, max threads: 16
+* Environment: development
+* Listening on tcp://0.0.0.0:3000
+```
+On your browser visit `0.0.0.0:3000` to access Skylab. <br> <br>
 &nbsp;
 5. Sync local folders with vagrant folders so you can make changes locally or in vagrant
 ```
