@@ -14,14 +14,14 @@ git clone https://github.com/nusskylab/nusskylab.git               # Clone NUSSk
 ```
 &nbsp;
 2. Set up Vagrant.
-Make sure you have installed [Vagrant](https://www.vagrantup.com/downloads.html) and [VirtualBox](https://www.virtualbox.org/wiki/Downloads).
+Make sure you have installed [Vagrant](https://www.vagrantup.com/downloads.html) and [VirtualBox](https://www.virtualbox.org/wiki/Downloads). <br>
 Upon vagrant up, let it run while it sets up.
 ```
 cd path/to/nusskylab  #change directory into the directory of NUSSkylab                                                 
 vagrant up            # creates the default user
 ```
 &nbsp;
-If you see the below error log upon completion of vagrant up, it means rails is install and ready to go.
+If you see the below error log upon completion of vagrant up, it means rails is install and ready to go. <br>
 **THIS IS AN ERROR RESULTING FROM TESTING THE VAGRANT FILE, IT WILL NOT AFFECT DEVELOPMENT.** <br>
 **If there are other errors please raise an issue and we will look at it.**
 ```
@@ -43,7 +43,7 @@ cd /vagrant
 ```
 rails server -b 0.0.0.0
 ```
-On your browser visit `0.0.0.0:3000` to access Skylab.
+On your browser visit `0.0.0.0:3000` to access Skylab. <br>
 &nbsp;
 5. Sync local folders with vagrant folders so you can make changes locally or in vagrant
 ```
