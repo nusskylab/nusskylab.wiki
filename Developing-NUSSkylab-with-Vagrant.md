@@ -20,7 +20,7 @@ Upon vagrant up, let it run while it sets up.
 cd path/to/nusskylab  #change directory into the directory of NUSSkylab                                                 
 vagrant up            # creates the default user
 ```
-&nbsp:
+&nbsp;
 If you see the below error log upon completion of vagrant up, it means rails is install and ready to go.
 **THIS IS AN ERROR RESULTING FROM TESTING THE VAGRANT FILE, IT WILL NOT AFFECT DEVELOPMENT.**
 **IF THERE ARE OTHER ERRORS OTHER THAN THIS, PLEASE CREATE A NEW ISSUE AND WE WILL LOOK AT IT.**
