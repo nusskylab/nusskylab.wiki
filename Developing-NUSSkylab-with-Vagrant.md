@@ -43,7 +43,7 @@ cd /vagrant
 ```
 rails server -b 0.0.0.0
 ```
-On your browser visit `0.0.0.0:3000` to access Skylab. <br>
+On your browser visit `0.0.0.0:3000` to access Skylab. <br> <br><br>
 &nbsp;
 5. Sync local folders with vagrant folders so you can make changes locally or in vagrant
 ```
