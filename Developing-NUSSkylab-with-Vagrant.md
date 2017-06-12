@@ -23,7 +23,7 @@ vagrant up            # creates the default user
 &nbsp;
 If you see the below error log upon completion of vagrant up, it means rails is install and ready to go.
 **THIS IS AN ERROR RESULTING FROM TESTING THE VAGRANT FILE, IT WILL NOT AFFECT DEVELOPMENT.**
-**IF THERE ARE OTHER ERRORS OTHER THAN THIS, PLEASE CREATE A NEW ISSUE AND WE WILL LOOK AT IT.**
+**If there are other errors please raise an issue and we will look at it.**
 ```
 ==> default: /home/vagrant/.rbenv/versions/2.3.3/lib/ruby/gems/2.3.0/gems/devise-3.5.10/lib/devise/rails/routes.rb:489:in `raise_no_secret_key': Devise.secret_key was not set. Please add the following to your Devise initializer:
 ==> default:
