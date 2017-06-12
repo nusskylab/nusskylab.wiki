@@ -58,7 +58,11 @@ Puma 2.11.3 starting...
 ```
 On your browser visit `0.0.0.0:3000` to access Skylab. <br> <br>
 &nbsp;
-5. Sync local folders with vagrant folders so you can make changes locally or in vagrant
+5. Sync local folders with vagrant folders so you can make changes locally or in vagrant <br>
+**It is recomanded to make changes and git pushes locally and use vagrant environment to test your changes since you do not have rails or rake locally**<br>
+**Run the rsync-auto command below and your local changes will be immediately changed in vagrant as well, allowing you to test in vagrant whilst making changes locally**
+
+
 ```
 Open a new terminal tab
 cd path/to/nusskylab   
