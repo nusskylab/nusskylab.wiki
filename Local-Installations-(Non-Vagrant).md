@@ -1,5 +1,5 @@
 The recommended installation procedure in setup using Vagrant. 
-However, if you decide to not use vagrant, this is an installation guide to help you run the app on your local machine for MAC OS.
+However, if you decide to not use vagrant, this is an installation guide to help you run the app on your local machine for Mac OS.
 
 _Tested by [Justin](github.com/njyjn) as at May 26 2017._
 
