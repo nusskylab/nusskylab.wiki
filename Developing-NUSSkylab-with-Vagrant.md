@@ -40,7 +40,7 @@ cd /vagrant
 ```
 &nbsp;
 4. Run the server on `0.0.0.0` <br>
-Make sure you are in the directory in vagrant after ssh into vagrant.
+Make sure you are in the directory /vagrant after ssh into vagrant.
 ```
 rails server -b 0.0.0.0
 ```
