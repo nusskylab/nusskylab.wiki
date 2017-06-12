@@ -65,7 +65,7 @@ cd path/to/nusskylab
 vagrant rsync-auto     #run the command to sync folders with vagrant
 ```
 &nbsp;
-If rsync is running, you should the log below in your terminal
+If rsync is running, you should see the log below in your terminal
 ```
 ==> default: Doing an initial rsync...
 ==> default: Rsyncing folder: /Users/wengkiat/webprojects/nusskylab/ => /vagrant
