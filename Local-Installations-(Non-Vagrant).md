@@ -1,4 +1,5 @@
-The recommended installation procedure in setup using Vagrant has not been updated for newer versions of OS X. While a fix is being worked on, this is an installation guide to help you run the app on your local machine.
+The recommended installation procedure in setup using Vagrant. 
+However, if you decide to not use vagrant, this is an installation guide to help you run the app on your local machine for MAC OS.
 
 _Tested by [Justin](github.com/njyjn) as at May 26 2017._
 
