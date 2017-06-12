@@ -45,7 +45,7 @@ Make sure you are in the directory /vagrant after ssh into vagrant.
 rails server -b 0.0.0.0
 ```
 &nbsp;
-You should see the log below if rails is running successfully running
+You should see the log below if rails is running successfully
 ```
 => Booting Puma
 => Rails 4.2.2 application starting in development on http://0.0.0.0:3000
