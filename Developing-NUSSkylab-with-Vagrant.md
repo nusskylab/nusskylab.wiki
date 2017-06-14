@@ -32,6 +32,28 @@ If you see the below error log upon completion of vagrant up, it means rails is 
 ==> default: Please ensure you restarted your application after installing Devise or setting the key.
 ```
 &nbsp;
+<br> Run vagrant provision after vagrant up as vagrant fails to register keys and will be unable to run bundle exec rake db:migrate.
+```
+vagrant provison
+```
+&nbsp;
+```
+==> default: == 20150404163930 CreateUsers: migrating ======================================
+==> default: -- create_table(:users)
+==> default:    -> 0.0137s
+==> default: == 20150404163930 CreateUsers: migrated (0.0137s) =============================
+==> default: == 20150405062257 CreateStudents: migrating ===================================
+==> default: -- create_table(:students)
+==> default:    -> 0.0064s
+==> default: -- add_foreign_key(:students, :users)
+==> default:    -> 0.0042s
+==> default: == 20150405062257 CreateStudents: migrated (0.0108s) ==========================
+==> default: == 20150405062431 CreateMentors: migrating ====================================
+==> default: -- create_table(:mentors)
+==> default:    -> 0.0059s
+==> default: -- add_foreign_key(:mentors, :users)
+```
+&nbsp;
 3. Start development with vagrant.
 ```
 cd path/to/nusskylab
