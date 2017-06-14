@@ -32,11 +32,12 @@ If you see the below error log upon completion of vagrant up, it means rails is 
 ==> default: Please ensure you restarted your application after installing Devise or setting the key.
 ```
 &nbsp;
-<br> Run vagrant provision after vagrant up as vagrant fails to register keys and will be unable to run bundle exec rake db:migrate.
+<br> Run vagrant provision after vagrant up as vagrant fails to register keys at first run and and will be unable to run rake commands such as bundle exec rake db:migrate.
 ```
-vagrant provison
+vagrant provison #ensure you are in the same directory that you run vagrant up
 ```
 &nbsp;
+Below shows part of the log you should see if bundle exec rake db:migrate is successful
 ```
 ==> default: == 20150404163930 CreateUsers: migrating ======================================
 ==> default: -- create_table(:users)
