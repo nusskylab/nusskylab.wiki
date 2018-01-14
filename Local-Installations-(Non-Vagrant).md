@@ -6,6 +6,7 @@ _Tested by [Justin](github.com/njyjn) as at May 26 2017._
 # Prerequisites
 - Homebrew
 - (via brew) `postgres`
+- Xcode and Command Line Tools
 
 # Preparation
 1. Install Gems, install DB.
@@ -16,7 +17,8 @@ postgres -D path/to/new-folder-name-for-db          # initializes the created da
 ```
 
 - You may encounter a Puma installation error during `bundle install` on macOS El Capitan and later. Refer to this: https://github.com/puma/puma/issues/783 for fix. (Remember to change version)
-- Same for CapybaraWebKit. Refer here: https://github.com/thoughtbot/capybara-webkit/wiki/Installing-Qt-and-compiling-capybara-webkit#macos-sierra-1012-el-capitan-1011-and-yosemite-1010
+- Same for capybara-webkit. Refer here: https://github.com/thoughtbot/capybara-webkit/wiki/Installing-Qt-and-compiling-capybara-webkit#macos-sierra-1012-el-capitan-1011-and-yosemite-1010
+- You may also encounter an error when installing QT if you installed Xcode and Command Line Tools in a different order. Refer here: https://stackoverflow.com/questions/33728905/qt-creator-project-error-xcode-not-set-up-properly-you-may-need-to-confirm-t#35098040
 
 &nbsp;
 2. Open a new Terminal window. Now we will create a new user nusskylab.
