@@ -110,7 +110,7 @@ password for nusskylab: nusskylab
 SELECT * FROM users;
 ```
 &nbsp;
-3. Create new entry in `nusskylab_dev` database, `admins` table. **Replace `user_id` with your user `id` referenced previously.**
+3. Create new entry in `nusskylab_dev` database, `admins` table. **Replace `**user_id**` with your user `id` (which is the number) referenced previously.**
 ```
 INSERT INTO admins VALUES (1, **user_id** , current_timestamp, current_timestamp, extract(year from current_date));
 ```
