@@ -1,6 +1,8 @@
 The recommended installation procedure in setup using Vagrant. 
 However, if you decide to not use vagrant, this is an installation guide to help you run the app on your local machine for Mac OS.
 
+**UPDATE:** This tutorial is outdated. It may not work for more recent setups/OSes.
+
 _Tested by [Justin](github.com/njyjn) as at May 26 2017._
 
 # Prerequisites
@@ -34,6 +36,8 @@ cd path/to/nusskylab
 bundle exec rake db:create
 bundle exec rake db:migrate
 ```
+
+**Note: This is where it breaks for macOS High Sierra**
 &nbsp;
 4. Run the server on `0.0.0.0`
 ```
