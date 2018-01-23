@@ -105,7 +105,8 @@ If rsync is running, you should see the log below in your terminal
 
 2. Check your `id` in `nusskylab_dev` database, `users` table.
 ```
-psql -d nusskylab_dev
+psql nusskylab -d nusskylab_dev
+password for nusskylab: nusskylab
 SELECT * FROM users;
 ```
 &nbsp;
