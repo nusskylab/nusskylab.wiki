@@ -34,7 +34,7 @@ If you see the below error log upon completion of vagrant up, it means rails is 
 &nbsp;
 <br> Run vagrant provision after vagrant up as vagrant fails to register keys at first run and and will be unable to run rake commands such as bundle exec rake db:migrate.
 ```
-vagrant provison #ensure you are in the same directory that you run vagrant up
+vagrant provision #ensure you are in the same directory that you run vagrant up
 ```
 &nbsp;
 Below shows part of the log you should see if bundle exec rake db:migrate is successful
