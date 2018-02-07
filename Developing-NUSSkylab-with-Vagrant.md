@@ -21,6 +21,8 @@ cd path/to/nusskylab  #change directory into the directory of NUSSkylab
 vagrant up            # creates the default user
 ```
 &nbsp;
+For **Windows** users, you may need to enable virtualization from your BIOS if you encounter a timeout when running vagrant up (the steps to do so vary from system to system). <br><br>
+&nbsp;
 If you see the below error log upon completion of vagrant up, it means rails is installed and ready to go. <br>
 **THIS IS AN ERROR RESULTING FROM TESTING THE VAGRANT FILE, IT WILL NOT AFFECT DEVELOPMENT.** <br>
 **If there are other errors please raise an issue and we will look at it.**
