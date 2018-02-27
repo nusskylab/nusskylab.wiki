@@ -101,7 +101,7 @@ If rsync is running, you should see the log below in your terminal
 ==> default:   - Exclude: [".vagrant/", ".git/"]
 ==> default: Watching: /Users/wengkiat/webprojects/nusskylab
 ```
-ℹ️ Changed files do not synce from the vagrant folder to the local folder, quote from [documentation](https://www.vagrantup.com/docs/synced-folders/rsync.html):
+ℹ️ Changed files do not sync from the vagrant folder to the local folder, quote from [documentation](https://www.vagrantup.com/docs/synced-folders/rsync.html):
 
 `
 The rsync synced folder does a one-time one-way sync from the machine running to the machine being started by Vagrant.
