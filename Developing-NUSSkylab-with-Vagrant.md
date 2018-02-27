@@ -91,7 +91,7 @@ On your browser visit `0.0.0.0:3000` to access Skylab. <br> <br>
 ```
 Open a new terminal tab
 cd path/to/nusskylab   
-vagrant rsync-auto     #run the command to sync folders with vagrant
+vagrant rsync-auto     #run the command to sync vagrant folders to the local folder
 ```
 &nbsp;
 If rsync is running, you should see the log below in your terminal
@@ -101,6 +101,12 @@ If rsync is running, you should see the log below in your terminal
 ==> default:   - Exclude: [".vagrant/", ".git/"]
 ==> default: Watching: /Users/wengkiat/webprojects/nusskylab
 ```
+ℹ️ Changed files do not synce from the vagrant folder to the local folder, quote from [documentation](https://www.vagrantup.com/docs/synced-folders/rsync.html):
+
+`
+The rsync synced folder does a one-time one-way sync from the machine running to the machine being started by Vagrant.
+`
+
 # Configuring the first ever admin
 **DO THESE STEPS WITHIN VAGRANT (ssh vagrant)**
 1. Log in using NUS OpenID at `0.0.0.0:3000`.
