@@ -25,7 +25,7 @@ In order to update the Gemfiles with the least pain, it is recommended for you t
     - For Non-Mac users
         - Unfortunately, this has not been tested, but you could potentially try a two-way rsync but with some performance penalties
         - [How to enable two-way folder sync in Vagrant with VirtualBox?](https://stackoverflow.com/questions/34448717/how-to-enable-two-way-folder-sync-in-vagrant-with-virtualbox)
-    - We know that this is much harder for non-Mac users, but there's no good way around it
+        - We know that this is much harder for non-Mac users, but there's no good way around it
 
 1. Committing and pushing changes to GitHub
 
