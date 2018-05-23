@@ -1,5 +1,3 @@
-# Guide to updating Gems (in progress)
-
 This guide aims to help new contributors get started with safely updating the RubyGems for nusskylab. This workflow to updating gems might not perfect as it is in progress and we are still learning too, but this is what we have for now.
 
 ## Important resources
