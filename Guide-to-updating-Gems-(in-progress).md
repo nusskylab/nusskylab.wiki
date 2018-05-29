@@ -19,14 +19,13 @@ In order to update the Gemfiles with the least pain, it is recommended for you t
 
 1. Copying the changes made to your local repo
     - For Mac users
-        - With Ruby built-in into the Mac, Mac users have the luxury of installing bundler and their dependencies into their local environments and updating the local repo by just making the changes by running ``` bundle lock --update gem name ``` and committing the changes
-        - Take note to only update the gem you have installed, do not commit any other changes in other gems.
+        - With Ruby built-in into the Mac, Mac users have the luxury of installing bundler and their dependencies into their local environments and updating the local repo by just making the changes by running ``` bundle lock --update gem name ```
     - For Non-Mac users
         - Unfortunately, this has not been tested, but you could potentially try a two-way rsync but with some performance penalties
         - [How to enable two-way folder sync in Vagrant with VirtualBox?](https://stackoverflow.com/questions/34448717/how-to-enable-two-way-folder-sync-in-vagrant-with-virtualbox)
         - We know that this is much harder for non-Mac users, but there's no good way around it
 
-1. Committing and pushing changes to GitHub
+1. Committing and pushing changes to GitHub `Take note to only update the gem you have installed, do not commit any other changes in other gems.`
 
 ## Things to take note of
 - Vagrant rsync is one way
