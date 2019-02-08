@@ -109,7 +109,7 @@ The rsync synced folder does a one-time one-way sync from the machine running to
 
 # Configuring the first ever admin
 **DO THESE STEPS WITHIN VAGRANT (ssh vagrant)**
-1. Log in using NUS OpenID at `0.0.0.0:3000`.
+1. Log in using NUS OpenID at `0.0.0.0:3000`. (Click on "Sign in with NUS")
 
 2. Check your `id` in `nusskylab_dev` database, `users` table.
 ```
