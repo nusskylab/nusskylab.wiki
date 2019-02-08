@@ -8,6 +8,10 @@
 ### Getting started
 [Readme](https://github.com/nusskylab/nusskylab/blob/master/README.md)
 
+[Setting up Skylab w/ vagrant](https://github.com/nusskylab/nusskylab/wiki/Developing-NUSSkylab-with-Vagrant)
+
+[Rebuilding your vagrant VM](https://github.com/nusskylab/nusskylab/wiki/Rebuilding-VM-with-Vagrant)
+
 [Setting up Skylab locally](https://github.com/nusskylab/nusskylab/wiki/Local-Installations-(Non-Vagrant))
 
 [Setting up Thredded](https://github.com/nusskylab/nusskylab/wiki/Thredded-Setup-Guide)
