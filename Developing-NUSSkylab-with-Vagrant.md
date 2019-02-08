@@ -123,7 +123,7 @@ SELECT * FROM users;
 INSERT INTO admins VALUES (1, **user_id** , current_timestamp, current_timestamp, extract(year from current_date));
 ```
 
-4. For **developers** to load the database with your own fixture data (optional)
+4. For **developers** to load the database with your own fixture data (optional). Run the following in shh.
 ```
 bundle exec rake db:fixtures:load RAILS_ENV="development"
 ```
