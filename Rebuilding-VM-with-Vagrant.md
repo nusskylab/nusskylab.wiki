@@ -1,25 +1,25 @@
 1. Go to the root directory of the nusskylab file.
-2. To check if any files have been changed. Skip to step 4 if there are no changes.
+2. To check if any files have been changed. Skip to step 5 if there are no changes.
 
 `git status`
 
-If you want to see the modification
+3. If you want to see the modification
 
 `git diff`
 
-3. To undo all modified files to the last commit.
+4. To undo all modified files to the last commit.
 
 `git reset --hard`
 
-4. Stop the VM
+5. Stop the VM
 
 `vagrant halt`
 
-5. Delete the VM
+6. Delete the VM
 
 `vagrant destroy`
 
-6. Rebuild the VM
+7. Rebuild the VM
 
 `vagrant up`
 
