@@ -3,6 +3,10 @@
 
 `git status`
 
+If you want to see the modification
+
+`git diff`
+
 3. To undo all modified files to the last commit.
 
 `git reset --hard`
