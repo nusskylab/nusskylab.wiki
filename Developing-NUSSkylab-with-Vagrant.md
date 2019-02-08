@@ -130,7 +130,7 @@ bundle exec rake db:fixtures:load RAILS_ENV="development"
 
 # Up and running
 ```
-postgres -D nusskylab-db         # start the db instance
+# postgres -D nusskylab-db         # start the db instance
 rails server -b 0.0.0.0          # start the rails server
 ```
 
