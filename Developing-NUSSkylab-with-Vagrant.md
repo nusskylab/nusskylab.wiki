@@ -111,10 +111,10 @@ The rsync synced folder does a one-time one-way sync from the machine running to
 **DO THESE STEPS WITHIN VAGRANT (ssh vagrant)**
 1. Log in using NUS OpenID at `0.0.0.0:3000`. (Click on "Sign in with NUS")
 
-2. Check your `id` in `nusskylab_dev` database, `users` table.
+2. Check your `id` in `nusskylab_dev` database, `users` table. Password for nusskylab: nusskylab
+
 ```
 psql nusskylab -d nusskylab_dev
-password for nusskylab: nusskylab
 SELECT * FROM users;
 ```
 &nbsp;
