@@ -118,9 +118,9 @@ psql nusskylab -d nusskylab_dev
 SELECT * FROM users;
 ```
 &nbsp;
-3. Create new entry in `nusskylab_dev` database, `admins` table. **Replace `**user_id**` with your user `id` (which is the number indicated by the "id" column) referenced previously.**
+3. Create new entry in `nusskylab_dev` database, `admins` table. **Replace `**id**` with your `id` (which is the number indicated by the "id" column)**
 ```
-INSERT INTO admins VALUES (1, **user_id** , current_timestamp, current_timestamp, extract(year from current_date));
+INSERT INTO admins VALUES (1, **id** , current_timestamp, current_timestamp, extract(year from current_date));
 ```
 
 4. For **developers** to load the database with your own fixture data (optional). Run the following in shh.
