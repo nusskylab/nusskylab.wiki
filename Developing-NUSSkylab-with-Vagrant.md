@@ -122,6 +122,7 @@ SELECT * FROM users;
 ```
 INSERT INTO admins VALUES (1, **id** , current_timestamp, current_timestamp, extract(year from current_date));
 ```
+Logout and login again.
 
 4. For **developers** to load the database with your own fixture data (optional). Run the following in shh.
 ```
