@@ -25,6 +25,7 @@ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile
 # Zsh note: Modify your ~/.zshrc file instead of ~/.bash_profile.
 echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
 # Restart your shell so that PATH changes take effect
+source ~/.bash_profile
 type rbenv
 # for rbenv install: ruby-build
 git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
