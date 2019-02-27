@@ -89,6 +89,9 @@ server {
 
 Run <code>service nginx retart</code> for reloading the nginx server and you are done~
 
+Run <code>ps aux | grep puma</code> and note down the puma process_id.
+Then <code>sudo kill -9 process_id</code> to stop the server.
+
 Notes:
 
 * Enable nginx to proxy-pass: setsebool httpd_can_network_connect on
