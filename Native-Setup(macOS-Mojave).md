@@ -226,3 +226,7 @@ https://stackoverflow.com/questions/32397607/missing-secret-token-and-secret-key
 <!--  -->
 <!-- stack level too deep error   -->
 <!-- https://stackoverflow.com/questions/41504106/ruby-2-4-and-rails-4-stack-level-too-deep-systemstackerror -->
+
+Deleting all your ruby gems to do a reinstall
+https://gist.github.com/nixpulvis/5042764
+curl -Ls https://gist.github.com/nixpulvis/5042764/raw/7daa611e707f1884eb701551464bfd1dc9e7a953/gem-reset | ruby
