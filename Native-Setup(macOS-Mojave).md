@@ -34,7 +34,7 @@ This is because your computer might sometimes revert to system ruby 2.3.7 silent
 
 # Installing Bundler
 ```
-gem install bundler
+gem install bundler -v 1.17.3
 ```
 
 # Installing Xcode and setting the correct version
