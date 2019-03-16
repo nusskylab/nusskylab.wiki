@@ -161,8 +161,8 @@ $ source ~/.zshenv
 
 # Setup database
 ```
-$ initdb nusskylab-db               # initializes a new db cluster
-$ postgres -D nusskylab-db          # initializes the created database
+$ initdb nusskylab_dev               # initializes a new db cluster
+$ postgres -D nusskylab_dev          # initializes the created database
 ```
 Do not close this window. Open a new terminal window for the next few commands.
 ```
@@ -199,7 +199,7 @@ INSERT INTO admins VALUES (1, **user_id** , current_timestamp, current_timestamp
 # Up and running
 Now whenever you want to start developing locally, simply start the db server as well as the rails server with these two commands:
 ```
-postgres -D nusskylab-db         # start the db instance
+postgres -D nusskylab_dev        # start the db instance
 rails server -b 0.0.0.0          # start the rails server
 ```
 
