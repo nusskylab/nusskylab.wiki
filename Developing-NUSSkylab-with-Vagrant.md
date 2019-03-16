@@ -109,30 +109,22 @@ The rsync synced folder does a one-time one-way sync from the machine running to
 
 # Configuring the first ever admin
 **DO THESE STEPS WITHIN VAGRANT (ssh vagrant)**
-1. Log in using NUS OpenID at `0.0.0.0:3000`. (Click on "Sign in with NUS")
 
-2. Check your `id` in `nusskylab_dev` database, `users` table. Password for nusskylab: nusskylab
+1. For **developers** to load the database with your own fixture data (optional). Run the following in shh.
+```
+bundle exec rake db:fixtures:load RAILS_ENV="development"
+```
+2. Log in using NUS OpenID at `0.0.0.0:3000`. (Click on "Sign in with NUS")
 
+3. Check your `id` in `nusskylab_dev` database, `users` table. Password for nusskylab: nusskylab
 ```
 psql nusskylab -d nusskylab_dev
 SELECT * FROM users;
 ```
 &nbsp;
-3. Create new entry in `nusskylab_dev` database, `admins` table. **Replace `**id**` with your `id` (which is the number indicated by the "id" column)**
+
+4. Create new entry in `nusskylab_dev` database, `admins` table. **Replace `**id**` with your `id` (which is the number indicated by the "id" column)**
 ```
 INSERT INTO admins VALUES (1, **id** , current_timestamp, current_timestamp, extract(year from current_date));
 ```
 Logout and login again.
-
-4. For **developers** to load the database with your own fixture data (optional). Run the following in shh.
-```
-bundle exec rake db:fixtures:load RAILS_ENV="development"
-```
-
-# Up and running
-```
-# postgres -D nusskylab-db         # start the db instance
-rails server -b 0.0.0.0          # start the rails server
-```
-
-On your browser visit `0.0.0.0:3000` to access Skylab.
