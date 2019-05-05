@@ -96,6 +96,7 @@ Notes:
 
 * Enable nginx to proxy-pass: setsebool httpd_can_network_connect on
 
+
 References:
 
 * http://stackoverflow.com/questions/23948527/13-permission-denied-while-connecting-to-upstreamnginx
