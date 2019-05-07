@@ -167,7 +167,7 @@ $ postgres -D nusskylab_dev          # initializes the created database
 Do not close this window. Open a new terminal window for the next few commands.
 ```
 $ cd path/to/nusskylab
-$ eval "(rbenv init -)"
+$ eval "$(rbenv init -)"
 $ ruby -v # Check that you are using rbenv ruby 2.3.3, not system ruby 2.3.7
 ruby 2.3.3p222 (2016-11-21 revision 56859) [x86_64-darwin18]
 $ psql postgres
