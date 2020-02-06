@@ -4,8 +4,13 @@ This is the recommended installation procedure in setup using Vagrant.
 _Tested by [Weng Kiat](github.com/wengkiat) as at June 10 2017._
 
 # Prerequisites
+For Windows:
 1. Install [Vagrant](https://www.vagrantup.com/downloads.html) (version 2.2.6_x86_64)
 2. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) (version 6.0.6)
+
+For Mac:
+1. Install [Vagrant](https://www.vagrantup.com/downloads.html) (version 2.2.7)
+2. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) (version 6.0.4)
 
 # Preparation
 1. Clone NUSSkylab into your desired directory
