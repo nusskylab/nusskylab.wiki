@@ -83,6 +83,34 @@ Below shows part of the log you should see if **vagrant provision** is successfu
 ==> default:    -> 0.0059s
 ==> default: -- add_foreign_key(:mentors, :users)
 ```
+When running `vagrant provision`, this message may be shown. More information in section 5.
+```
+    default: To see why this extension failed to compile, please check the mkmf.log which can
+    default: be found here:
+    default:
+    default: /home/vagrant/.rbenv/versions/2.3.3/lib/ruby/gems/2.3.0/extensions/x86_64-linux/2.3.0-static/pg-0.18.4/mkmf.log
+    default:
+    default: extconf failed, exit code 1
+    default:
+    default: Gem files will remain installed in
+    default: /home/vagrant/.rbenv/versions/2.3.3/lib/ruby/gems/2.3.0/gems/pg-0.18.4 for
+    default: inspection.
+    default: Results logged to
+    default: /home/vagrant/.rbenv/versions/2.3.3/lib/ruby/gems/2.3.0/extensions/x86_64-linux/2.3.0-static/pg-0.18.4/gem_make.out
+    default:
+    default: An error occurred while installing pg (0.18.4), and Bundler cannot continue.
+    default: Make sure that `gem install pg -v '0.18.4' --source 'https://rubygems.org/'`
+    default: succeeds before bundling.
+    default:
+    default: In Gemfile:
+    default:   pg
+    default: Inserting dummy tokens to run rails
+    default: Inserting Keys!
+    default: Keys Successfully Inserted
+    default: Populating rails databases
+    default: bundler: failed to load command: rake (/home/vagrant/.rbenv/versions/2.3.3/bin/rake)
+    default: Bundler::GemNotFound: Could not find rake-13.0.1 in any of the sources
+```
 &nbsp;
 4. Start development with vagrant.
 ```
@@ -108,7 +136,63 @@ Puma 2.11.3 starting...
 * Environment: development
 * Listening on tcp://0.0.0.0:3000
 ```
-On your browser visit `localhost:3000` to access Skylab. <br> <br>
+On your browser visit `localhost:3000` to access Skylab. 
+
+If you have the error message earlier when running `vagrant provision`, it is likely that you are unable to run `rails s -b 0.0.0.0`. A message will appear to ask you to run `bundle install`, but after running it, this message will appear:
+```
+To see why this extension failed to compile, please check the mkmf.log which can be found here:
+
+  /home/vagrant/.rbenv/versions/2.3.3/lib/ruby/gems/2.3.0/extensions/x86_64-linux/2.3.0-static/pg-0.18.4/mkmf.log
+
+extconf failed, exit code 1
+
+Gem files will remain installed in /home/vagrant/.rbenv/versions/2.3.3/lib/ruby/gems/2.3.0/gems/pg-0.18.4 for inspection.
+Results logged to /home/vagrant/.rbenv/versions/2.3.3/lib/ruby/gems/2.3.0/extensions/x86_64-linux/2.3.0-static/pg-0.18.4/gem_make.out
+
+An error occurred while installing pg (0.18.4), and Bundler cannot continue.
+Make sure that `gem install pg -v '0.18.4' --source 'https://rubygems.org/'` succeeds before bundling.
+
+In Gemfile:
+  pg
+```
+
+By refering to the [server setup guide](https://github.com/nusskylab/nusskylab/wiki/Server-Setup-Guide), the solution is to run the commands below:
+
+`sudo yum install postgresql-server`. A prompt may pop up to ask if this is the correct version. Hit `y` and proceed.
+
+`sudo yum install postgresql-devel`. Same prompt may appear. Hit `y` and proceed.
+
+`sudo postgresql-setup initdb`
+
+`sudo systemctl start postgresql`
+
+`sudo systemctl enable postgresql`
+
+`sudo -i -u postgres`. This command will open a bash terminal.
+
+`psql -c "create user nusskylab with createdb login password 'nusskylab';"`. Type this command into the bash terminal.
+
+`exit`
+
+`sudo sed -i 's/peer/md5/g' /var/lib/pgsql/data/pg_hba.conf`
+
+`sudo systemctl restart postgresql`.
+
+Next, run `bundle install`, and should no longer see the `pg` install error.
+
+User is now able to run `rails s -b 0.0.0.0`. However, when going to `localhost:3000`, the following error may be shown:
+![image](https://user-images.githubusercontent.com/48383749/111039389-d205e900-8468-11eb-8a51-8ce8c4f60e6a.png)
+In this case, run 
+```
+bundle exec rake db:create
+bundle exec rake db:migrate
+```
+and the error should be resolved. If `bundle exec rake db:create` gives an error, and the error message is as shown below, please visit [issue#854](https://github.com/nusskylab/nusskylab/issues/854) and [pr#855](https://github.com/nusskylab/nusskylab/pull/855) for a fix.
+```
+Couldn't create database for {"adapter"=>"postgresql", "pool"=>5, "username"=>"nusskylab", "password"=>"nusskylab", "timeout"=>5000, "database"=>"nusskylab_dev"}
+PG::InvalidParameterValue: ERROR:  new encoding (UTF8) is incompatible with the encoding of the template database (SQL_ASCII)
+HINT:  Use the same encoding as in the template database, or use template0 as template.
+```
 &nbsp;
 6. Sync local folders with vagrant folders so you can make changes locally or in vagrant <br>
 **It is recommended to make changes and git pushes locally and use vagrant environment to test your changes since you do not have rails or rake locally**<br>
