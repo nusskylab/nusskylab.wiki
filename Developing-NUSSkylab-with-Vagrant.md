@@ -2,6 +2,7 @@
 This is the recommended installation procedure in setup using Vagrant. 
 
 _Tested by [Weng Kiat](github.com/wengkiat) as at June 10 2017._
+_Tested by [Dian Hao](https://github.com/yapdianhao) as at March 14 2020._
 
 # Prerequisites
 For Windows:
