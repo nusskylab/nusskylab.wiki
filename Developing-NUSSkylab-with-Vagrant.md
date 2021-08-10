@@ -220,7 +220,7 @@ If rsync is running, you should see the log below in your terminal
 The rsync synced folder does a one-time one-way sync from the machine running to the machine being started by Vagrant.
 `
 
-# Configuring the first ever admin
+# Configuring the first ever admin, stale
 **DO THESE STEPS WITHIN VAGRANT (ssh vagrant)**
 
 1. For **developers** to load the database with your own fixture data (optional). Run the following in ssh in the /vagrant directory.
