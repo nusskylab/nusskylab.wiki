@@ -178,23 +178,27 @@ By refering to the [server setup guide](https://github.com/nusskylab/nusskylab/w
 
 `sudo sed -i 's/peer/md5/g' /var/lib/pgsql/data/pg_hba.conf`
 
-`sudo systemctl restart postgresql`.
+`sudo systemctl restart postgresql`
 
-Next, run `bundle install`, and should no longer see the `pg` install error.
+Then, add requirements for particular gems.
 
-User is now able to run `rails s -b 0.0.0.0`. However, when going to `localhost:3000`, the following error may be shown:
-![image](https://user-images.githubusercontent.com/48383749/111039389-d205e900-8468-11eb-8a51-8ce8c4f60e6a.png)
-In this case, run 
+`yum install xorg-x11-server-Xvfb`
+
+`yum install qtwebkit-devel`
+
+`sudo ln -s /usr/lib64/qt4/bin/qmake /usr/bin/qmake`
+
+`curl --silent --location https://rpm.nodesource.com/setup_5.x | sudo bash -`
+
+`sudo yum -y install nodejs`
+
+Navigate to the cloned app folder and run `bundle install` for installing all gems. Then setup the database by first changing the configuration for database in config/database.yml to match with your Postgres super user credentials(you can use manually create 3 databases for one user and use that user's credentials and omit the db:create step) and run:
+
 ```
 bundle exec rake db:create
 bundle exec rake db:migrate
 ```
-and the error should be resolved. If `bundle exec rake db:create` gives an error, and the error message is as shown below, please visit [issue#854](https://github.com/nusskylab/nusskylab/issues/854) and [pr#855](https://github.com/nusskylab/nusskylab/pull/855) for a fix.
-```
-Couldn't create database for {"adapter"=>"postgresql", "pool"=>5, "username"=>"nusskylab", "password"=>"nusskylab", "timeout"=>5000, "database"=>"nusskylab_dev"}
-PG::InvalidParameterValue: ERROR:  new encoding (UTF8) is incompatible with the encoding of the template database (SQL_ASCII)
-HINT:  Use the same encoding as in the template database, or use template0 as template.
-```
+
 &nbsp;
 6. Sync local folders with vagrant folders so you can make changes locally or in vagrant <br>
 **It is recommended to make changes and git pushes locally and use vagrant environment to test your changes since you do not have rails or rake locally**<br>
