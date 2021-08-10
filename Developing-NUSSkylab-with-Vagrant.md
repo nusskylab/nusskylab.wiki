@@ -20,7 +20,7 @@ For Mac:
 cd path/to/your-desired-directory                                  # Change directory to the directory you want to clone
 git clone https://github.com/nusskylab/nusskylab.git               # Clone NUSSkylab
 ```
-&nbsp;
+
 2. Make sure you have installed [Vagrant](https://www.vagrantup.com/downloads.html) and [VirtualBox](https://www.virtualbox.org/wiki/Downloads). <br>Set up Vagrant.
 ```
 cd path/to/nusskylab  #change directory into the directory of NUSSkylab                                                 
@@ -113,15 +113,13 @@ When running `vagrant provision`, this message may be shown. More information in
     default: bundler: failed to load command: rake (/home/vagrant/.rbenv/versions/2.3.3/bin/rake)
     default: Bundler::GemNotFound: Could not find rake-13.0.1 in any of the sources
 ```
-&nbsp;
-4. Start development with vagrant.
+3. Start development with vagrant.
 ```
 cd path/to/nusskylab
 vagrant ssh
 cd /vagrant
 ```
-&nbsp;
-5. Run the server on `0.0.0.0` <br>
+4. Run the server on `0.0.0.0` <br>
 Make sure you are in the directory /vagrant after ssh into vagrant.
 ```
 rails server -b 0.0.0.0
@@ -182,9 +180,9 @@ By refering to the [server setup guide](https://github.com/nusskylab/nusskylab/w
 
 Then, add requirements for particular gems.
 
-`yum install xorg-x11-server-Xvfb`
+`sudo yum install xorg-x11-server-Xvfb`
 
-`yum install qtwebkit-devel`
+`sudo yum install qtwebkit-devel`
 
 `sudo ln -s /usr/lib64/qt4/bin/qmake /usr/bin/qmake`
 
@@ -192,15 +190,13 @@ Then, add requirements for particular gems.
 
 `sudo yum -y install nodejs`
 
-Navigate to the cloned app folder and run `bundle install` for installing all gems. Then setup the database by first changing the configuration for database in config/database.yml to match with your Postgres super user credentials(you can use manually create 3 databases for one user and use that user's credentials and omit the db:create step) and run:
+Navigate to the cloned app folder with `cd app` and run `bundle install` for installing all gems. Then setup the database by first changing the configuration for database in config/database.yml to match with your Postgres super user credentials(you can use manually create 3 databases for one user and use that user's credentials and omit the db:create step) and run:
 
 ```
 bundle exec rake db:create
 bundle exec rake db:migrate
 ```
-
-&nbsp;
-6. Sync local folders with vagrant folders so you can make changes locally or in vagrant <br>
+5. Sync local folders with vagrant folders so you can make changes locally or in vagrant <br>
 **It is recommended to make changes and git pushes locally and use vagrant environment to test your changes since you do not have rails or rake locally**<br>
 **Run the rsync-auto command below and your local changes will be immediately changed in vagrant as well, allowing you to test in vagrant whilst making changes locally**
 
@@ -224,7 +220,10 @@ If rsync is running, you should see the log below in your terminal
 The rsync synced folder does a one-time one-way sync from the machine running to the machine being started by Vagrant.
 `
 
-# Configuring the first ever admin, stale
+# Using Skylab as the first user
+1. Inserting a user into the database
+
+# Configuring the first ever admin
 **DO THESE STEPS WITHIN VAGRANT (ssh vagrant)**
 
 1. For **developers** to load the database with your own fixture data (optional). Run the following in ssh in the /vagrant directory.
