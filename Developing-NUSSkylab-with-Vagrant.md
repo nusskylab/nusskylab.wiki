@@ -227,7 +227,11 @@ We are going to inject a user into the database via the rails console. Enter the
 `user = User.new`
 This command will create a new user. The below will be the output:
 ```
-=> #<User id: nil, email: "", uid: nil, user_name: nil, created_at: nil, updated_at: nil, encrypted_password: "", reset_password_token: nil, reset_password_sent_at: nil, remember_created_at: nil, sign_in_count: 0, current_sign_in_at: nil, last_sign_in_at: nil, current_sign_in_ip: nil, last_sign_in_ip: nil, provider: 0, github_link: "", linkedin_link: "", blog_link: "", program_of_study: 0, self_introduction: "", matric_number: "">
+=> #<User id: nil, email: "", uid: nil, user_name: nil, created_at: nil, updated_at: nil, 
+encrypted_password: "", reset_password_token: nil, reset_password_sent_at: nil, remember_created_at: nil, 
+sign_in_count: 0, current_sign_in_at: nil, last_sign_in_at: nil, current_sign_in_ip: nil, last_sign_in_ip: 
+nil, provider: 0, github_link: "", linkedin_link: "", blog_link: "", program_of_study: 0, self_introduction:
+"", matric_number: "">
 ```
 3. Assign the user id
 `user.id = 1`
