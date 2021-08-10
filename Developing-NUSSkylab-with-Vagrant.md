@@ -221,7 +221,29 @@ The rsync synced folder does a one-time one-way sync from the machine running to
 `
 
 # Using Skylab as the first user
-1. Inserting a user into the database
+1. Injecting the first user into the database
+We are going to inject a user into the database via the rails console. Enter the command `rails c` to open the rails console.
+2. Initialize the user object
+`user = User.new`
+This command will create a new user. The below will be the output:
+```
+=> #<User id: nil, email: "", uid: nil, user_name: nil, created_at: nil, updated_at: nil, encrypted_password: "", reset_password_token: nil, reset_password_sent_at: nil, remember_created_at: nil, sign_in_count: 0, current_sign_in_at: nil, last_sign_in_at: nil, current_sign_in_ip: nil, last_sign_in_ip: nil, provider: 0, github_link: "", linkedin_link: "", blog_link: "", program_of_study: 0, self_introduction: "", matric_number: "">
+```
+3. Assign the user id
+`user.id = 1`
+This will assign the new user's id. Enter the command `user` to verify that the field `id` is being initialized to 1.
+
+4. Assign the user name
+`user.user_name = 'dianhao'`, for example. You can enter your name, but make sure the quotation marks (string) is included.
+
+5. Assign the user email
+`user.email = 'dian_hao_yap@u.nus.edu'`, for example.
+
+6. Assign the user password
+ `user.password = 'TheAnswerIs42'`. Enter any password you like, but make sure it is at least 6 characters.
+
+7. Save the user
+`user.save!` will save the user into the database. Stop the rails console with `ctrl D`.
 
 # Configuring the first ever admin
 **DO THESE STEPS WITHIN VAGRANT (ssh vagrant)**
