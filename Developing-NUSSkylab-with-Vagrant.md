@@ -220,11 +220,11 @@ If rsync is running, you should see the log below in your terminal
 The rsync synced folder does a one-time one-way sync from the machine running to the machine being started by Vagrant.
 `
 
-# Using Skylab as the first user
-1. Injecting the first user into the database
+# Using Skylab as the first user, configuring as first admin
+1. Injecting the first user into the database <br />
 We are going to inject a user into the database via the rails console. Enter the command `rails c` to open the rails console.
-2. Initialize the user object
-`user = User.new`
+2. Initialize the user object <br />
+`user = User.new` <br />
 This command will create a new user. The below will be the output:
 ```
 => #<User id: nil, email: "", uid: nil, user_name: nil, created_at: nil, updated_at: nil, 
@@ -233,42 +233,30 @@ sign_in_count: 0, current_sign_in_at: nil, last_sign_in_at: nil, current_sign_in
 nil, provider: 0, github_link: "", linkedin_link: "", blog_link: "", program_of_study: 0, self_introduction:
 "", matric_number: "">
 ```
-3. Assign the user id
-`user.id = 1`
+3. Assign the user id <br />
+`user.id = 1` <br />
 This will assign the new user's id. Enter the command `user` to verify that the field `id` is being initialized to 1.
 
-4. Assign the user name
+4. Assign the user name <br />
 `user.user_name = 'nusskylabuser'`, for example. You can enter your name, but make sure the quotation marks (string) is included.
 
-5. Assign the user email
+5. Assign the user email <br />
 `user.email = 'nusskylab@u.nus.edu'`, for example.
 
-6. Assign the user password
+6. Assign the user password <br />
  `user.password = 'nusskylab'`. Enter any password you like, but make sure it is at least 6 characters.
 
-7. Save the user
+7. Save the user <br />
 `user.save!` will save the user into the database. Stop the rails console with `ctrl D`.
 
-# Configuring the first ever admin
-**DO THESE STEPS WITHIN VAGRANT (ssh vagrant)**
-
-1. For **developers** to load the database with your own fixture data (optional). Run the following in ssh in the /vagrant directory.
-```
-bundle exec rake db:fixtures:load RAILS_ENV="development"
-```
-If can't find rake-12.3.1, run **bundle install** and try again.
-
-2. Log in using NUS OpenID at `localhost:3000`. (Click on "Sign in with NUS")
-
-3. Check your `id` in `nusskylab_dev` database, `users` table. Password for nusskylab: nusskylab
-```
-psql nusskylab -d nusskylab_dev
-SELECT * FROM users;
-```
-&nbsp;
-
-4. Create new entry in `nusskylab_dev` database, `admins` table. **Replace `**id**` with your `id` (which is the number indicated by the "id" column)**
+8. Insert the user into the admins database <br />
+Often developers need the admin role during development to test on admin role features. Therefore, it is necessary to insert the first user as an admin.
+- First, start the PostgreSQL console. <br />
+`psql nusskylab -d nusskylab_dev`
+- View your user id that you injected in the above steps <br />
+`SELECT * FROM USERS;`
+- Create new entry in `nusskylab_dev` database, `admins` table. Replace `id` with your `id` (which is the number indicated by the "id" column).
 ```
 INSERT INTO admins VALUES (1, **id** , current_timestamp, current_timestamp, extract(year from current_date));
 ```
-Logout and login again
+
