@@ -238,13 +238,13 @@ nil, provider: 0, github_link: "", linkedin_link: "", blog_link: "", program_of_
 This will assign the new user's id. Enter the command `user` to verify that the field `id` is being initialized to 1.
 
 4. Assign the user name
-`user.user_name = 'dianhao'`, for example. You can enter your name, but make sure the quotation marks (string) is included.
+`user.user_name = 'nusskylabuser'`, for example. You can enter your name, but make sure the quotation marks (string) is included.
 
 5. Assign the user email
-`user.email = 'dian_hao_yap@u.nus.edu'`, for example.
+`user.email = 'nusskylab@u.nus.edu'`, for example.
 
 6. Assign the user password
- `user.password = 'TheAnswerIs42'`. Enter any password you like, but make sure it is at least 6 characters.
+ `user.password = 'nusskylab'`. Enter any password you like, but make sure it is at least 6 characters.
 
 7. Save the user
 `user.save!` will save the user into the database. Stop the rails console with `ctrl D`.
