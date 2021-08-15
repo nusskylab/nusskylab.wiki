@@ -28,7 +28,27 @@ vagrant up            # creates the default user
 ```
 Upon **vagrant up**, let it run while it sets up.
 
-&nbsp;
+For **Mac OS** users, If this is your first time installing Virtualbox, or you had a recent update in your OS, you may encounter this error:
+
+```
+Bringing machine 'default' up with 'virtualbox' provider...
+==> default: Clearing any previously set network interfaces...
+There was an error while executing `VBoxManage`, a CLI used by Vagrant
+for controlling VirtualBox. The command and stderr is shown below.
+
+Command: ["hostonlyif", "create"]
+
+Stderr: 0%...
+Progress state: NS_ERROR_FAILURE
+VBoxManage: error: Failed to create the host-only adapter
+VBoxManage: error: VBoxNetAdpCtl: Error while adding new interface: failed to open /dev/vboxnetctl: No such file or directory
+VBoxManage: error: Details: code NS_ERROR_FAILURE (0x80004005), component HostNetworkInterfaceWrap, interface IHostNetworkInterface
+VBoxManage: error: Context: "RTEXITCODE handleCreate(HandlerArg *)" at line 95 of file VBoxManageHostonly.cpp
+```
+
+In this case, please shut down all VMs, reinstall VirtualBox and go to System Preferences > Security & Privacy Then hit the "Allow" button to let Oracle (VirtualBox) load. For more info, refer to this [link](https://stackoverflow.com/questions/21069908/vboxmanage-error-failed-to-create-the-host-only-adapter).
+
+
 For **Windows** users, you may need to enable virtualization from your BIOS if you encounter a timeout when running vagrant up (the steps to do so vary from system to system).  If there's a timeout, in the nusskylab directory, open Vagrantfile with a text editor. Look for and add the line **vb.gui = true** so that it looks like this:
 ```
   config.vm.provider "virtualbox" do |vb|
