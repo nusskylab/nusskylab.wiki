@@ -12,7 +12,7 @@ For Windows:
 
 For Mac:
 1. Install [Vagrant](https://www.vagrantup.com/downloads.html) (version 2.2.7)
-2. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) (version 6.0.4)
+2. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) (version 6.1.26)
 
 # Preparation
 1. Clone NUSSkylab into your desired directory
@@ -270,7 +270,7 @@ This will assign the new user's id. Enter the command `user` to verify that the 
 `user.save!` will save the user into the database. Stop the rails console with `ctrl D`.
 
 8. Insert the user into the admins database <br />
-Often developers need the admin role during development to test on admin role features. Therefore, it is necessary to insert the first user as an admin.
+Often developers need the admin role during development to test on admin role features. Therefore, it is necessary to insert the first user as an admin. Perform these in vagrant:
 - First, start the PostgreSQL console. <br />
 `psql nusskylab -d nusskylab_dev`
 - View your user id that you injected in the above steps <br />
