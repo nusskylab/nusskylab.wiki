@@ -214,7 +214,7 @@ Navigate to the cloned app folder with `cd app` and run `bundle install` for ins
 
 If you see an error similar to "Retrying fetcher due to error (2/4): Bundler::Fetcher::CertificateFailureError Could not verify the SSL certificate for https://rails-assets.org/.", run `export BUNDLE_SSL_VERIFY_MODE=0` and then `bundle install`.
 
-Then setup the database by first changing the configuration for database in config/database.yml to match with your Postgres super user credentials(you can use manually create 3 databases for one user and use that user's credentials and omit the db:create step) and run:
+Afterwards, setup the database by first changing the configuration for database in config/database.yml to match with your Postgres super user credentials(you can use manually create 3 databases for one user and use that user's credentials and omit the db:create step) and run:
 
 ```
 bundle exec rake db:create
