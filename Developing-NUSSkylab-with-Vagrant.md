@@ -217,6 +217,8 @@ Navigate to the cloned app folder with `cd app` and run `bundle install` for ins
 Afterwards, setup the database by first changing the configuration for database in config/database.yml to match with your Postgres super user credentials(you can use manually create 3 databases for one user and use that user's credentials and omit the db:create step) and run:
 
 ```
+#go back to vagrant folder
+cd /vagrant
 bundle exec rake db:create
 bundle exec rake db:migrate
 ```
